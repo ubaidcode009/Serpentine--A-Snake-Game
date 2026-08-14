@@ -1,0 +1,3 @@
+# This directory stores scores.json when MySQL is not available.
+# It is created automatically by Apache/PHP on first score save.
+# Do not delete this file — it ensures the directory exists in version control.
